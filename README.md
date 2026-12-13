@@ -1,10 +1,12 @@
 # 천공의 잔광 리메이크
 
-**[Windows PC판 다운로드](https://github.com/juhyeonmoon10/aetherfall-remake/releases/download/v1.0.0/Aetherfall-PC.zip)**  ·  ZIP 56.9 MB
+**[Windows PC판 다운로드](https://github.com/juhyeonmoon10/aetherfall-remake/releases/download/v1.0.1/Aetherfall-PC.zip)**  ·  ZIP 55.1 MB
 
-**[안드로이드판 다운로드](https://github.com/juhyeonmoon10/aetherfall-remake/releases/download/v1.0.0/Aetherfall-Android.apk)**  ·  APK 48.9 MB
+**[안드로이드판 다운로드](https://github.com/juhyeonmoon10/aetherfall-remake/releases/download/v1.0.1/Aetherfall-Android.apk)**  ·  APK 48.9 MB
 
 **[설치 없이 웹에서 플레이](https://aetherfall-remake.sean127122.chatgpt.site/)**  ·  경량판
+
+v1.0.1에서 모든 일반 몬스터와 보스의 체력을 20% 올렸습니다. 공격력과 전투 패턴은 그대로입니다.
 
 ## 처음 시작할 때
 
